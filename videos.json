@@ -370,5 +370,72 @@
         "title": "Summary"
       }
     ]
+  },
+  {
+    "id": "cnb-parametric-fluorescence",
+    "title": "Catching the Big Bang's Neutrinos with Light (Parametric fluorescence and the cosmic neutrino background, in Korean)",
+    "summary": "Relic neutrinos from the Big Bang have never been detected. This paper proposes that inside a cold solid a heavy neutrino can turn into a lighter one plus an infrared photon, at a rate boosted by coherence and resonance. Narrated in Korean.",
+    "date": "2026-11-30",
+    "duration": 439,
+    "video": "videos/cnb-parametric-fluorescence/video.mp4",
+    "poster": "videos/cnb-parametric-fluorescence/poster.jpg",
+    "tags": [
+      "neutrinos",
+      "cosmic neutrino background",
+      "Korean"
+    ],
+    "paper": {
+      "authors": "G.-y. Huang and S. Zhou",
+      "title": "Probing Cosmic Neutrino Background through Parametric Fluorescence",
+      "cite": "Phys. Rev. Lett. 136, 081003 (2026), arXiv:2507.10868",
+      "url": "https://arxiv.org/abs/2507.10868"
+    },
+    "credits": "An unofficial educational explainer of the paper, narrated in Korean. All drawings were made for this video; no figures from the paper are reproduced.",
+    "chapters": [
+      {
+        "t": 0,
+        "title": "Introduction"
+      },
+      {
+        "t": 22,
+        "title": "Two relics of the Big Bang"
+      },
+      {
+        "t": 63,
+        "title": "Why relic neutrinos are so hard to find"
+      },
+      {
+        "t": 108,
+        "title": "The key idea: parametric fluorescence"
+      },
+      {
+        "t": 162,
+        "title": "Borrowed from nonlinear optics"
+      },
+      {
+        "t": 188,
+        "title": "Boost 1: coherence"
+      },
+      {
+        "t": 229,
+        "title": "Boost 2: resonance"
+      },
+      {
+        "t": 273,
+        "title": "How big is the signal?"
+      },
+      {
+        "t": 305,
+        "title": "The obstacle and the fix: slow light"
+      },
+      {
+        "t": 350,
+        "title": "The experiment"
+      },
+      {
+        "t": 384,
+        "title": "Summary"
+      }
+    ]
   }
 ]
